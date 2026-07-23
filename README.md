@@ -1,16 +1,14 @@
-## Hi there 👋
+# Karl Wildermuth
 
-<!--
-**wyldek/wyldek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior QA Engineer with experience building automated test solutions for Android, XR, Unity, connected devices, and complex software systems.
 
-Here are some ideas to get you started:
+Most of my professional work has been developed in private enterprise repositories and cannot be shared publicly. This profile exclusively contains personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Focus
+
+- Test automation and framework development
+- Python, Kotlin, C#, Lua, and Android tooling
+- CI/CD and automated quality workflows
+- API, application, device, and system-level testing
+- Unity and multiplayer application development
+- AI-assisted engineering and test development
